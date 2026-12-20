@@ -1,29 +1,29 @@
 {
-  "trained_at": "2026-12-13T09:57:23.817721+00:00",
-  "rmse": 871.3191813335854,
-  "mape_pct": 6.6372452501787365,
-  "naive_baseline_rmse": 1021.6708639119873,
-  "naive_baseline_mape_pct": 7.6138568494622545,
-  "n_train_rows": 1968,
+  "trained_at": "2026-12-20T01:45:50.458800+00:00",
+  "rmse": 897.0609080729397,
+  "mape_pct": 7.062719126419205,
+  "naive_baseline_rmse": 730.1584588293147,
+  "naive_baseline_mape_pct": 4.967169964735124,
+  "n_train_rows": 1980,
   "n_validation_rows": 48,
   "n_features": 24,
   "validation_weeks": 4,
   "train_period": [
     "2023-09-18",
-    "2026-11-02"
+    "2026-11-09"
   ],
   "top_features": {
-    "sku_PREMIUM_20": 0.6152999997138977,
-    "region_Lagos": 0.2409999966621399,
-    "region_Kano": 0.04899999871850014,
-    "region_Ibadan": 0.021800000220537186,
-    "region_Port_Harcourt": 0.019300000742077827,
-    "own_price_lag_1w": 0.013199999928474426,
-    "holiday_week": 0.009800000116229057,
-    "sku_MIDRANGE_20": 0.007199999876320362,
-    "month": 0.006500000134110451,
-    "sku_VALUE_20": 0.004600000102072954,
-    "own_price_lag_4w": 0.00419999985024333,
-    "week_of_year": 0.0019000000320374966
+    "sku_PREMIUM_20": 0.6323000192642212,
+    "region_Lagos": 0.22370000183582306,
+    "region_Kano": 0.04749999940395355,
+    "region_Ibadan": 0.019999999552965164,
+    "region_Port_Harcourt": 0.016899999231100082,
+    "own_price_lag_1w": 0.012600000016391277,
+    "sku_VALUE_20": 0.008799999952316284,
+    "holiday_week": 0.008799999952316284,
+    "sku_MIDRANGE_20": 0.006500000134110451,
+    "month": 0.005799999926239252,
+    "tax_change": 0.00570000009611249,
+    "own_price_lag_4w": 0.004000000189989805
   }
 }
